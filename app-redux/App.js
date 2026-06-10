@@ -1,14 +1,12 @@
 import { StatusBar } from 'expo-status-bar';
-import { View } from 'react-native';
 import { Provider } from 'react-redux';
 import { store } from './src/redux/store';
-import CounterScreen from './src/components/CounterScreen';
+import CartScreen from './src/components/CartScreen';
 
 export default function App() {
   return (
     <Provider store={store}>
-      <CounterScreen/>
+      <CartScreen />
     </Provider>
   );
 }
-
